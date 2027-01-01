@@ -16,19 +16,19 @@ public struct LemmyCreateSite: Codable, Hashable, Sendable {
     public let name: String
     /// Available on all versions
     public let sidebar: String?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let description: String?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let icon: String?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let banner: String?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let enableDownvotes: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let enableNsfw: Bool?
     /// Available on all versions
     public let communityCreationAdminOnly: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let requireEmailVerification: Bool?
     /// Available on all versions
     public let applicationQuestion: String?
@@ -42,55 +42,55 @@ public struct LemmyCreateSite: Codable, Hashable, Sendable {
     public let legalInformation: String?
     /// Available on all versions
     public let applicationEmailAdmins: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let hideModlogModNames: Bool?
     /// Available on all versions
     public let discussionLanguages: [Int]?
     /// Available on all versions
     public let slurFilterRegex: String?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let actorNameMaxLength: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitMessage: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitMessagePerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitPost: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitPostPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitRegister: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitRegisterPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitImage: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitImagePerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitComment: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitCommentPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitSearch: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let rateLimitSearchPerSecond: Int?
     /// Available on all versions
     public let federationEnabled: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let federationDebug: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let captchaEnabled: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let captchaDifficulty: String?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let allowedInstances: [String]?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let blockedInstances: [String]?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let taglines: [String]?
     /// Available on all versions
     public let registrationMode: LemmyRegistrationMode?
-    /// Available between 0.19.4 and 0.19.21
+    /// Available between 0.19.4 and 0.19.22
     public let defaultSortType: LemmySortType?
     /// Available from 0.19.4 onwards
     public let contentWarning: String?
@@ -136,6 +136,12 @@ public struct LemmyCreateSite: Codable, Hashable, Sendable {
     public let rateLimitImportUserSettingsMaxRequests: Int?
     /// Available from 1.0.0-alpha onwards
     public let rateLimitImportUserSettingsIntervalSeconds: Int?
+    /// Verification email requests per IP or IPv6 /64 subnet. Zero disables requests.
+    /// Available from 1.0.0-alpha onwards
+    public let rateLimitResendVerificationEmailMaxRequests: Int?
+    /// Verification email request window in seconds.
+    /// Available from 1.0.0-alpha onwards
+    public let rateLimitResendVerificationEmailIntervalSeconds: Int?
     /// Available from 1.0.0-alpha onwards
     public let oauthRegistration: Bool?
     /// Available from 1.0.0-alpha onwards
@@ -242,6 +248,8 @@ public extension LemmyCreateSite {
         case rateLimitSearchIntervalSeconds = "rate_limit_search_interval_seconds"
         case rateLimitImportUserSettingsMaxRequests = "rate_limit_import_user_settings_max_requests"
         case rateLimitImportUserSettingsIntervalSeconds = "rate_limit_import_user_settings_interval_seconds"
+        case rateLimitResendVerificationEmailMaxRequests = "rate_limit_resend_verification_email_max_requests"
+        case rateLimitResendVerificationEmailIntervalSeconds = "rate_limit_resend_verification_email_interval_seconds"
         case oauthRegistration = "oauth_registration"
         case reportsEmailAdmins = "reports_email_admins"
         case federationSignedFetch = "federation_signed_fetch"

@@ -10,7 +10,7 @@
 import Foundation
 import Rest
 
-/// Unavailable after 0.19.21
+/// Unavailable after 0.19.22
 public struct LemmyModTransferCommunityView: Codable, Hashable, Sendable {
     /// Available on all versions
     public let modTransferCommunity: LemmyModTransferCommunity

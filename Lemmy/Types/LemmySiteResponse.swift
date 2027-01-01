@@ -14,7 +14,7 @@ import Rest
 public struct LemmySiteResponse: Codable, Hashable, Sendable {
     /// Available on all versions
     public let siteView: LemmySiteView
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let taglines: [LemmyTagline]?
 }
 

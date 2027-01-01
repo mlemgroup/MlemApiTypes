@@ -27,9 +27,9 @@ public struct LemmyPrivateMessageReport: Codable, Hashable, Sendable {
     public let resolved: Bool
     /// Available on all versions
     public let resolverId: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let published: Date?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let updated: Date?
     /// Available from 1.0.0-alpha onwards
     public let publishedAt: Date?
@@ -37,6 +37,9 @@ public struct LemmyPrivateMessageReport: Codable, Hashable, Sendable {
     public let updatedAt: Date?
     /// Available from 1.0.0-alpha onwards
     public let conclusion: String?
+    /// Set only by a local admin/mod action. Incoming federation writes `resolved` but not this.
+    /// Available from 1.0.0-alpha onwards
+    public let resolvedLocally: Bool?
 }
 
 public extension LemmyPrivateMessageReport {
@@ -53,5 +56,6 @@ public extension LemmyPrivateMessageReport {
         case publishedAt = "published_at"
         case updatedAt = "updated_at"
         case conclusion = "conclusion"
+        case resolvedLocally = "resolved_locally"
     }
 }

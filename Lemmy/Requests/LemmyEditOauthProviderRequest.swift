@@ -30,7 +30,8 @@ public struct LemmyEditOauthProviderRequest: PutRequest {
       autoVerifyEmail: Bool?,
       accountLinkingEnabled: Bool?,
       usePkce: Bool?,
-      enabled: Bool?
+      enabled: Bool?,
+      usernameClaim: String?
     ) {
         self.body = .init(
             id: id,
@@ -44,7 +45,8 @@ public struct LemmyEditOauthProviderRequest: PutRequest {
             autoVerifyEmail: autoVerifyEmail,
             accountLinkingEnabled: accountLinkingEnabled,
             usePkce: usePkce,
-            enabled: enabled
+            enabled: enabled,
+            usernameClaim: usernameClaim
         )
     }
 }

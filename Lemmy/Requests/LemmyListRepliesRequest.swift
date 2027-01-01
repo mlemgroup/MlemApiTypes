@@ -10,7 +10,7 @@
 import Foundation
 import Rest
 
-/// Unavailable after 0.19.21
+/// Unavailable after 0.19.22
 public struct LemmyListRepliesRequest: GetRequest {
     public typealias Parameters = LemmyGetReplies
     public typealias Response = LemmyGetRepliesResponse

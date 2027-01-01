@@ -15,7 +15,7 @@ public struct LemmyResendVerificationEmailRequest: PostRequest {
     public typealias Body = LemmyResendVerificationEmail
     public typealias Response = LemmySuccessResponse
     
-    public let path: String = "api/v4/account/auth/resend_verification_email"
+    public let path: String = "api/v4/account/auth/email/resend_verification"
     public let body: Body?
     
     init(

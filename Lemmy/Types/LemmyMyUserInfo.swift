@@ -20,7 +20,7 @@ public struct LemmyMyUserInfo: Codable, Hashable, Sendable {
     public let moderates: [LemmyCommunityModeratorView]
     /// Available on all versions
     public let communityBlocks: [LemmyCommunityBlockBridge]
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let instanceBlocks: [LemmyInstanceBlockView]?
     /// Available on all versions
     public let personBlocks: [LemmyPersonBlockBridge]
@@ -34,6 +34,9 @@ public struct LemmyMyUserInfo: Codable, Hashable, Sendable {
     public let instancePersonsBlocks: [LemmyInstance]?
     /// Available from 1.0.0-alpha onwards
     public let keywordBlocks: [String]?
+    /// JWT for authenticated RSS feeds (readonly)
+    /// Available from 1.0.0-alpha onwards
+    public let myFeedToken: String?
 }
 
 public extension LemmyMyUserInfo {
@@ -49,5 +52,6 @@ public extension LemmyMyUserInfo {
         case instanceCommunitiesBlocks = "instance_communities_blocks"
         case instancePersonsBlocks = "instance_persons_blocks"
         case keywordBlocks = "keyword_blocks"
+        case myFeedToken = "my_feed_token"
     }
 }

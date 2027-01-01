@@ -14,37 +14,37 @@ import Rest
 public struct LemmyLocalSiteRateLimit: Codable, Hashable, Sendable {
     /// Available on all versions
     public let localSiteId: Int
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let message: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let messagePerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let post: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let postPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let register: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let registerPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let image: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let imagePerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let comment: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let commentPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let search: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let searchPerSecond: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let published: Date?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let updated: Date?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let importUserSettings: Int?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let importUserSettingsPerSecond: Int?
     /// Available from 1.0.0-alpha onwards
     public let messageMaxRequests: Int?
@@ -78,6 +78,10 @@ public struct LemmyLocalSiteRateLimit: Codable, Hashable, Sendable {
     public let importUserSettingsMaxRequests: Int?
     /// Available from 1.0.0-alpha onwards
     public let importUserSettingsIntervalSeconds: Int?
+    /// Available from 1.0.0-alpha onwards
+    public let resendVerificationEmailMaxRequests: Int?
+    /// Available from 1.0.0-alpha onwards
+    public let resendVerificationEmailIntervalSeconds: Int?
 }
 
 public extension LemmyLocalSiteRateLimit {
@@ -115,5 +119,7 @@ public extension LemmyLocalSiteRateLimit {
         case updatedAt = "updated_at"
         case importUserSettingsMaxRequests = "import_user_settings_max_requests"
         case importUserSettingsIntervalSeconds = "import_user_settings_interval_seconds"
+        case resendVerificationEmailMaxRequests = "resend_verification_email_max_requests"
+        case resendVerificationEmailIntervalSeconds = "resend_verification_email_interval_seconds"
     }
 }

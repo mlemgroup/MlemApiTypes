@@ -10,10 +10,8 @@
 import Foundation
 import Rest
 
-/// Available from 0.19.4 onwards
+/// Available on all versions
 public struct LemmyLinkMetadata: Codable, Hashable, Sendable {
-    /// Available on all versions
-    public let contentType: String?
     /// Available on all versions
     public let title: String?
     /// Available on all versions
@@ -22,6 +20,8 @@ public struct LemmyLinkMetadata: Codable, Hashable, Sendable {
     public let image: URL?
     /// Available on all versions
     public let embedVideoUrl: URL?
+    /// Available from 0.19.4 onwards
+    public let contentType: String?
     /// Available from 1.0.0-alpha onwards
     public let imageWidth: Int?
     /// Available from 1.0.0-alpha onwards
@@ -34,11 +34,11 @@ public struct LemmyLinkMetadata: Codable, Hashable, Sendable {
 
 public extension LemmyLinkMetadata {
     enum CodingKeys: String, CodingKey {
-        case contentType = "content_type"
         case title = "title"
         case description = "description"
         case image = "image"
         case embedVideoUrl = "embed_video_url"
+        case contentType = "content_type"
         case imageWidth = "image_width"
         case imageHeight = "image_height"
         case videoWidth = "video_width"

@@ -14,7 +14,7 @@ import Rest
 public struct LemmyListPostLikes: Codable, Hashable, Sendable {
     /// Available on all versions
     public let postId: Int
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let page: Int?
     /// Available on all versions
     public let limit: Int?

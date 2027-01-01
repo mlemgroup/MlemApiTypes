@@ -22,13 +22,15 @@ public struct LemmyDeleteAccountRequest: RequestWithBody {
     init(
       endpoint: LemmyEndpointVersion,
       password: String,
-      deleteContent: Bool
+      deleteContent: Bool,
+      totp2faToken: String?
     ) {
         self.path = endpoint == .v4 ? "api/v4/account" : "api/v3/user/delete_account"
         self.method = endpoint == .v4 ? .delete : .post
         self.body = .init(
             password: password,
-            deleteContent: deleteContent
+            deleteContent: deleteContent,
+            totp2faToken: totp2faToken
         )
     }
 }

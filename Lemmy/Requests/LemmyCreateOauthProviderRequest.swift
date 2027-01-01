@@ -31,7 +31,8 @@ public struct LemmyCreateOauthProviderRequest: PostRequest {
       autoVerifyEmail: Bool?,
       accountLinkingEnabled: Bool?,
       usePkce: Bool?,
-      enabled: Bool?
+      enabled: Bool?,
+      usernameClaim: String?
     ) {
         self.body = .init(
             displayName: displayName,
@@ -46,7 +47,8 @@ public struct LemmyCreateOauthProviderRequest: PostRequest {
             autoVerifyEmail: autoVerifyEmail,
             accountLinkingEnabled: accountLinkingEnabled,
             usePkce: usePkce,
-            enabled: enabled
+            enabled: enabled,
+            usernameClaim: usernameClaim
         )
     }
 }
