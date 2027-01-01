@@ -10,7 +10,7 @@
 import Foundation
 import Rest
 
-/// Available between 0.19.2 and 0.19.21
+/// Available between 0.19.2 and 0.19.22
 public struct LemmyListPostLikesResponse: Codable, Hashable, Sendable {
     /// Available on all versions
     public let postLikes: [LemmyVoteView]

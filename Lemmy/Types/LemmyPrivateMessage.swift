@@ -22,11 +22,11 @@ public struct LemmyPrivateMessage: Codable, Hashable, Sendable {
     public let content: String
     /// Available on all versions
     public let deleted: Bool
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let read: Bool?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let published: Date?
-    /// Unavailable after 0.19.21
+    /// Unavailable after 0.19.22
     public let updated: Date?
     /// Available on all versions
     public let apId: ActorIdentifier
