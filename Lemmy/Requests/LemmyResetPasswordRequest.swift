@@ -22,7 +22,7 @@ public struct LemmyResetPasswordRequest: PostRequest {
       endpoint: LemmyEndpointVersion,
       email: String
     ) {
-        self.path = endpoint == .v4 ? "api/v4/account/auth/password_reset" : "api/v3/user/password_reset"
+        self.path = endpoint == .v4 ? "api/v4/account/auth/password/reset" : "api/v3/user/password_reset"
         self.body = .init(
             email: email
         )

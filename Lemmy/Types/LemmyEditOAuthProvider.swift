@@ -36,6 +36,8 @@ public struct LemmyEditOAuthProvider: Codable, Hashable, Sendable {
     public let usePkce: Bool?
     /// Available on all versions
     public let enabled: Bool?
+    /// Available on all versions
+    public let usernameClaim: String?
 }
 
 public extension LemmyEditOAuthProvider {
@@ -52,5 +54,6 @@ public extension LemmyEditOAuthProvider {
         case accountLinkingEnabled = "account_linking_enabled"
         case usePkce = "use_pkce"
         case enabled = "enabled"
+        case usernameClaim = "username_claim"
     }
 }

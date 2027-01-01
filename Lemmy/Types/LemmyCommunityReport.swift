@@ -42,6 +42,9 @@ public struct LemmyCommunityReport: Codable, Hashable, Sendable {
     public let updatedAt: Date?
     /// Available on all versions
     public let conclusion: String?
+    /// Set only by a local admin/mod action. Incoming federation writes `resolved` but not this.
+    /// Available on all versions
+    public let resolvedLocally: Bool
 }
 
 public extension LemmyCommunityReport {
@@ -61,5 +64,6 @@ public extension LemmyCommunityReport {
         case publishedAt = "published_at"
         case updatedAt = "updated_at"
         case conclusion = "conclusion"
+        case resolvedLocally = "resolved_locally"
     }
 }

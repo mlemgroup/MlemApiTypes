@@ -192,6 +192,12 @@ public struct LemmyEditSite: Codable, Hashable, Sendable {
     public let rateLimitImportUserSettingsMaxRequests: Int?
     /// Available from 1.0.0-alpha onwards
     public let rateLimitImportUserSettingsIntervalSeconds: Int?
+    /// Verification email requests per IP or IPv6 /64 subnet. Zero disables requests.
+    /// Available from 1.0.0-alpha onwards
+    public let rateLimitResendVerificationEmailMaxRequests: Int?
+    /// Verification email request window in seconds.
+    /// Available from 1.0.0-alpha onwards
+    public let rateLimitResendVerificationEmailIntervalSeconds: Int?
     /// Whether or not external auth methods can auto-register users.
     /// Available from 1.0.0-alpha onwards
     public let oauthRegistration: Bool?
@@ -311,6 +317,8 @@ public extension LemmyEditSite {
         case rateLimitSearchIntervalSeconds = "rate_limit_search_interval_seconds"
         case rateLimitImportUserSettingsMaxRequests = "rate_limit_import_user_settings_max_requests"
         case rateLimitImportUserSettingsIntervalSeconds = "rate_limit_import_user_settings_interval_seconds"
+        case rateLimitResendVerificationEmailMaxRequests = "rate_limit_resend_verification_email_max_requests"
+        case rateLimitResendVerificationEmailIntervalSeconds = "rate_limit_resend_verification_email_interval_seconds"
         case oauthRegistration = "oauth_registration"
         case defaultPostUpvotes = "default_post_upvotes"
         case defaultPostDownvotes = "default_post_downvotes"

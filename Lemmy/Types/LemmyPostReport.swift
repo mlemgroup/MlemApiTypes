@@ -45,6 +45,9 @@ public struct LemmyPostReport: Codable, Hashable, Sendable {
     public let violatesInstanceRules: Bool?
     /// Available from 1.0.0-alpha onwards
     public let conclusion: String?
+    /// Set only by a local admin/mod action. Incoming federation writes `resolved` but not this.
+    /// Available from 1.0.0-alpha onwards
+    public let resolvedLocally: Bool?
 }
 
 public extension LemmyPostReport {
@@ -64,5 +67,6 @@ public extension LemmyPostReport {
         case updatedAt = "updated_at"
         case violatesInstanceRules = "violates_instance_rules"
         case conclusion = "conclusion"
+        case resolvedLocally = "resolved_locally"
     }
 }

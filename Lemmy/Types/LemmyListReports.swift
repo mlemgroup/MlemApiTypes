@@ -12,7 +12,11 @@ import Rest
 
 /// Available from 1.0.0-alpha onwards
 public struct LemmyListReports: Codable, Hashable, Sendable {
-    /// Only shows the unresolved reports
+    /// Only shows reports that still need a local review.
+    /// 
+    /// A remote resolve leaves the report here when the reporter or the reported item's creator is
+    /// a local person. A community report has no item creator, so only a local reporter keeps it.
+    /// Other remote resolves leave this list. Federation does not write `resolved_locally`.
     /// Available on all versions
     public let unresolvedOnly: Bool?
     /// Filter the type of report.

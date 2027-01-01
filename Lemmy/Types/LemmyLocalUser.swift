@@ -121,6 +121,10 @@ public struct LemmyLocalUser: Codable, Hashable, Sendable {
     /// Whether to show media in the UI.
     /// Available from 1.0.0-alpha onwards
     public let showMedia: Bool?
+    /// Whether the UI should hide images and video until the user asks for them.
+    /// `auto` follows the device data-saver setting; web UIs treat it as `never`.
+    /// Available from 1.0.0-alpha onwards
+    public let lowBandwidthMode: LemmyLowBandwidthMode?
 }
 
 public extension LemmyLocalUser {
@@ -167,5 +171,6 @@ public extension LemmyLocalUser {
         case defaultItemsPerPage = "default_items_per_page"
         case invitedByLocalUserId = "invited_by_local_user_id"
         case showMedia = "show_media"
+        case lowBandwidthMode = "low_bandwidth_mode"
     }
 }

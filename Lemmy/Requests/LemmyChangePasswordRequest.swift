@@ -23,13 +23,15 @@ public struct LemmyChangePasswordRequest: PutRequest {
       newPassword: String,
       newPasswordVerify: String,
       oldPassword: String,
+      totp2faToken: String?,
       stayLoggedIn: Bool?
     ) {
-        self.path = endpoint == .v4 ? "api/v4/account/auth/change_password" : "api/v3/user/change_password"
+        self.path = endpoint == .v4 ? "api/v4/account/auth/password/change" : "api/v3/user/change_password"
         self.body = .init(
             newPassword: newPassword,
             newPasswordVerify: newPasswordVerify,
             oldPassword: oldPassword,
+            totp2faToken: totp2faToken,
             stayLoggedIn: stayLoggedIn
         )
     }

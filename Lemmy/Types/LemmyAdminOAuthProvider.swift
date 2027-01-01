@@ -62,6 +62,10 @@ public struct LemmyAdminOAuthProvider: Codable, Hashable, Sendable {
     /// switch to enable or disable PKCE
     /// Available on all versions
     public let usePkce: Bool
+    /// The OAuth 2.0 claim whose value becomes the username of a new user. If set, users can't
+    /// choose their own name.
+    /// Available on all versions
+    public let usernameClaim: String?
 }
 
 public extension LemmyAdminOAuthProvider {
@@ -81,5 +85,6 @@ public extension LemmyAdminOAuthProvider {
         case publishedAt = "published_at"
         case updatedAt = "updated_at"
         case usePkce = "use_pkce"
+        case usernameClaim = "username_claim"
     }
 }

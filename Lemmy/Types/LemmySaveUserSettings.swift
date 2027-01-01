@@ -42,7 +42,7 @@ public struct LemmySaveUserSettings: Codable, Hashable, Sendable {
     /// Available on all versions
     public let displayName: String?
     /// Your email.
-    /// Available on all versions
+    /// Unavailable after 0.19.22
     public let email: String?
     /// Your bio / info, in markdown.
     /// Available on all versions
@@ -106,6 +106,10 @@ public struct LemmySaveUserSettings: Codable, Hashable, Sendable {
     /// Whether to show media in the UI.
     /// Available from 1.0.0-alpha onwards
     public let showMedia: Bool?
+    /// Hide images and video on first load. `auto` follows device data saver (web treats it as
+    /// `never`), `never` shows them, `always` hides them until requested.
+    /// Available from 1.0.0-alpha onwards
+    public let lowBandwidthMode: LemmyLowBandwidthMode?
     /// A list of keywords used for blocking posts having them in title,url or body.
     /// Available from 1.0.0-alpha onwards
     public let blockingKeywords: [String]?
@@ -166,6 +170,7 @@ public extension LemmySaveUserSettings {
         case defaultItemsPerPage = "default_items_per_page"
         case defaultCommentSortType = "default_comment_sort_type"
         case showMedia = "show_media"
+        case lowBandwidthMode = "low_bandwidth_mode"
         case blockingKeywords = "blocking_keywords"
         case animatedImagesEnabled = "animated_images_enabled"
         case privateMessagesEnabled = "private_messages_enabled"

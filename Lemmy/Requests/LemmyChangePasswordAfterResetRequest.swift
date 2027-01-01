@@ -24,7 +24,7 @@ public struct LemmyChangePasswordAfterResetRequest: PostRequest {
       password: String,
       passwordVerify: String
     ) {
-        self.path = endpoint == .v4 ? "api/v4/account/auth/password_change" : "api/v3/user/password_change"
+        self.path = endpoint == .v4 ? "api/v4/account/auth/password/change_after_reset" : "api/v3/user/password_change"
         self.body = .init(
             token: token,
             password: password,

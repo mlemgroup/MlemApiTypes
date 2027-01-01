@@ -22,7 +22,7 @@ public struct LemmyVerifyEmailRequest: PostRequest {
       endpoint: LemmyEndpointVersion,
       token: String
     ) {
-        self.path = endpoint == .v4 ? "api/v4/account/auth/verify_email" : "api/v3/user/verify_email"
+        self.path = endpoint == .v4 ? "api/v4/account/auth/email/verify" : "api/v3/user/verify_email"
         self.body = .init(
             token: token
         )

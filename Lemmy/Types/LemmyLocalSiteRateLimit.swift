@@ -78,6 +78,10 @@ public struct LemmyLocalSiteRateLimit: Codable, Hashable, Sendable {
     public let importUserSettingsMaxRequests: Int?
     /// Available from 1.0.0-alpha onwards
     public let importUserSettingsIntervalSeconds: Int?
+    /// Available from 1.0.0-alpha onwards
+    public let resendVerificationEmailMaxRequests: Int?
+    /// Available from 1.0.0-alpha onwards
+    public let resendVerificationEmailIntervalSeconds: Int?
 }
 
 public extension LemmyLocalSiteRateLimit {
@@ -115,5 +119,7 @@ public extension LemmyLocalSiteRateLimit {
         case updatedAt = "updated_at"
         case importUserSettingsMaxRequests = "import_user_settings_max_requests"
         case importUserSettingsIntervalSeconds = "import_user_settings_interval_seconds"
+        case resendVerificationEmailMaxRequests = "resend_verification_email_max_requests"
+        case resendVerificationEmailIntervalSeconds = "resend_verification_email_interval_seconds"
     }
 }
